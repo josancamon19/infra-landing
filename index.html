@@ -26,7 +26,7 @@
   --ink: #111310;
   --muted: #62645f;
   --line: #c9c8c0;
-  --blue: #087db8;
+  --blue: #0874ab;
   --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
   --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
 }
@@ -174,6 +174,7 @@ h1 {
 }
 
 .grants-heading .grant-name {
+  display: inline-block;
   color: var(--blue);
   font-weight: 600;
 }
@@ -191,10 +192,9 @@ h1 {
 }
 
 .status span {
-  width: 0.42rem;
-  height: 0.42rem;
-  border-radius: 50%;
-  background: var(--blue);
+  width: 0.5rem;
+  height: 0.7rem;
+  border-inline: 0.16rem solid var(--muted);
 }
 
 .grants-content {
@@ -231,33 +231,6 @@ h1 {
 .details .terms {
   color: var(--muted);
   font-size: clamp(0.82rem, 1.15vw, 0.94rem);
-}
-
-.actions {
-  display: flex;
-  align-items: center;
-  gap: 1.5rem;
-  padding-bottom: 0.15rem;
-  font-family: var(--mono);
-  font-size: 0.72rem;
-}
-
-.apply {
-  display: flex;
-  gap: 2.5rem;
-  align-items: center;
-  justify-content: space-between;
-  min-width: 13.5rem;
-  padding: 0.85rem 1rem;
-  color: var(--paper);
-  background: var(--ink);
-  text-decoration: none;
-}
-
-.apply:hover,
-.apply:focus-visible {
-  color: white;
-  background: var(--blue);
 }
 
 @media (max-width: 720px) {
@@ -311,10 +284,6 @@ h1 {
   .details .terms {
     font-size: 0.78rem;
   }
-
-  .actions {
-    gap: 1.2rem;
-  }
 }
 
 @media (max-width: 460px) {
@@ -361,15 +330,6 @@ h1 {
     grid-template-columns: 1fr;
     gap: 0.7rem;
   }
-
-  .actions {
-    justify-content: space-between;
-  }
-
-  .apply {
-    min-width: 0;
-    gap: 1.25rem;
-  }
 }
 
 @media (max-height: 720px) {
@@ -415,14 +375,6 @@ h1 {
   .offer small,
   .details .terms {
     font-size: 0.58rem;
-  }
-
-  .actions {
-    font-size: 0.64rem;
-  }
-
-  .apply {
-    padding-block: 0.58rem;
   }
 }
 
@@ -476,12 +428,11 @@ h1 {
                                 >Not building a company yet?</span
                             >
                             <span class="grant-name"
-                                >Explore our compute grants</span
+                                >Compute grants are coming back soon.</span
                             >
                         </h2>
                         <p class="status">
-                            <span aria-hidden="true"></span>Applications open ·
-                            5-minute form
+                            <span aria-hidden="true"></span>Applications paused
                         </p>
                     </div>
 
@@ -507,22 +458,9 @@ h1 {
                             <p class="terms">
                                 This is a grant, not an investment. No equity,
                                 IP claims, or requirement to start a company or
-                                raise from Base10—just a short writeup. Rolling
-                                applications; responses within 24 hours.
+                                raise from Base10—just a short writeup.
                             </p>
                         </div>
-                    </div>
-
-                    <div class="actions">
-                        <a
-                            class="apply"
-                            href="https://form.typeform.com/to/mqJFttgs"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            Apply for a grant <span aria-hidden="true">↗</span>
-                        </a>
-                        <a href="mailto:infra@base10.vc">Ask a question</a>
                     </div>
                 </section>
             </main>
